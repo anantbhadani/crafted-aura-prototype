@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="title"><title id="title">Crafted Aura — Crafted with Soul</title><rect width="720" height="300" rx="12" fill="#fbf4e5"/><g fill="none" stroke="#bd974b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M360 26 C318 75 315 119 360 146 C405 119 402 75 360 26Z"/><path d="M360 146 C298 99 263 100 251 128 C278 168 319 174 360 146Z"/><path d="M360 146 C422 99 457 100 469 128 C442 168 401 174 360 146Z"/><path d="M360 143 C341 93 345 70 360 54 C375 70 379 93 360 143Z"/></g><text x="360" y="225" text-anchor="middle" font-family="Georgia,serif" font-size="74" font-weight="bold" fill="#402316">Crafted Aura</text><text x="360" y="265" text-anchor="middle" font-family="Georgia,serif" font-size="23" letter-spacing="5" fill="#402316">— CRAFTED WITH SOUL —</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 110" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Crafted Aura — Crafted With Soul</title>
+  <g transform="translate(5 18) scale(1.85)" fill="none" stroke="#BD974B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 6C28 14 26 22 32 32C38 22 36 14 32 6Z"/>
+    <path d="M32 32C22 28 18 18 22 10C26 14 29 22 32 32Z"/>
+    <path d="M32 32C42 28 46 18 42 10C38 14 35 22 32 32Z"/>
+    <path d="M32 34C18 34 10 26 8 18C16 18 24 24 32 34Z"/>
+    <path d="M32 34C46 34 54 26 56 18C48 18 40 24 32 34Z"/>
+  </g>
+  <text x="135" y="54" fill="#35251C" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="600">Crafted Aura</text>
+  <text x="137" y="82" fill="#75665A" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3.4">CRAFTED WITH SOUL</text>
+</svg>
