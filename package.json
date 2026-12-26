@@ -1,0 +1,7 @@
+{
+  "name": "crafted-aura-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node backend/server.js" },
+  "dependencies": { "cors": "^2.8.5", "express": "^4.21.2", "uuid": "^11.0.5" }
+}
